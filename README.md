@@ -19,3 +19,11 @@ New York City's pay-floor sets a minimum per-trip pay for Uber and Lyft drivers,
 ## Data
 
 NYC TLC High-Volume For-Hire Vehicle (HVFHV) trip records, 2022–2025 (782 million trips after sample restrictions).
+
+## Code
+
+The three notebooks behind the analysis, run in order:
+
+1. **`01_build_aggregates.ipynb`** — downloads the raw TLC HVFHV trip files and builds the aggregated tables the analysis reads (the only notebook that touches raw data).
+2. **`02_analysis_main.ipynb`** — the main analysis and all headline results, with the outlier-day exclusion rule applied.
+3. **`02_analysis_alldays_robustness.ipynb`** — the same analysis re-run keeping every day (no outlier exclusion), as a robustness check (Appendix A2 of the paper).
